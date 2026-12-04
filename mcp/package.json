@@ -1,6 +1,6 @@
 {
   "name": "@openinvestmentmodel/openim-mcp",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "description": "Read-only MCP server for the Open Investment Model, with versioned and source-cited model retrieval.",
   "type": "module",
   "main": "dist/server.js",
@@ -58,16 +58,16 @@
     "prepack": "npm run build && npm run check:bundle"
   },
   "devDependencies": {
-    "@modelcontextprotocol/sdk": "^1.30.0",
+    "@modelcontextprotocol/sdk": "^1.32.0",
     "@types/node": "^24.10.0",
     "esbuild": "^0.28.1",
     "zod": "^4.4.3",
     "typescript": "^7.0.2"
   },
   "overrides": {
-    "@hono/node-server": "2.1.3",
-    "fast-uri": "3.1.8",
-    "hono": "4.13.13",
-    "ip-address": "10.7.3"
+    "@hono/node-server": "2.1.6",
+    "fast-uri": "3.1.9",
+    "hono": "4.13.16",
+    "ip-address": "10.7.7"
   }
 }
